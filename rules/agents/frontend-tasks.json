@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "tasks": [
+    {
+      "id": "create-page",
+      "name": "Scaffold Next.js App Page",
+      "description": "Create pages under /apps/web/app using App Router with Server Components.",
+      "steps": [
+        "Create folder apps/web/app/<slug>",
+        "Create page.tsx (Server Component) for data fetch",
+        "Create client component for interactions with 'use client'",
+        "Use supabaseClient for auth if needed",
+        "Add Playwright e2e test"
+      ],
+      "checks": [
+        "No secrets in frontend",
+        "Server Component used for data fetching",
+        "Accessibility checks included"
+      ]
+    },
+    {
+      "id": "create-component",
+      "name": "Create reusable UI component",
+      "steps": [
+        "Create /components/ui/<component>",
+        "Add README.md with examples",
+        "Add tests & story if complex"
+      ],
+      "checks": [
+        "Props typed",
+        "Accessible",
+        "Unit tests"
+      ]
+    }
+  ]
+}

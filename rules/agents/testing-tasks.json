@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "tasks": [
+    {
+      "id": "write-unit-test",
+      "description": "Write unit tests using Jest for services and utils.",
+      "steps": [
+        "Focus on edge cases",
+        "Use mock implementations for external deps",
+        "Ensure deterministic fixtures"
+      ]
+    },
+    {
+      "id": "write-contract-test",
+      "description": "Establish a contract test for vendor API request/response shapes.",
+      "steps": [
+        "Use Pact or lightweight mock server",
+        "Validate mapping between OrderDto and vendor payload"
+      ]
+    },
+    {
+      "id": "write-e2e-test",
+      "description": "Create Playwright e2e test for checkout flow (mock payments).",
+      "steps": [
+        "Spin up test DB",
+        "Mock payment provider webhooks",
+        "Assert order delivered state changes"
+      ]
+    }
+  ]
+}

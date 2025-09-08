@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "tasks": [
+    {
+      "id": "create-endpoint",
+      "name": "Create API v1 Endpoint",
+      "description": "Add a new endpoint under /api/v1/ with controller -> service pattern.",
+      "constraints": [
+        "Controllers are thin",
+        "Add DTOs to shared-types if needed",
+        "Add unit tests"
+      ],
+      "steps": [
+        "Add route file in src/api/v1/routes (kebab-case)",
+        "Add controller in src/api/v1/controllers",
+        "Add validation schema in validators (Zod/Joi)",
+        "Add service method in src/services with constructor DI",
+        "Add tests for service & controller",
+        "Update shared-types if schema changed"
+      ],
+      "checks": [
+        "No business logic in controller",
+        "Service uses injected dependencies",
+        "All new code has tests"
+      ]
+    },
+    {
+      "id": "add-vendor-adapter",
+      "name": "Add Vendor Adapter",
+      "description": "Create vendor adapter implementing IVendorService and register in VendorFactory.",
+      "steps": [
+        "Create src/services/vendor/<vendor>.vendor.ts extending VendorBase",
+        "Implement placeOrder/getStatus with typed payloads",
+        "Write contract tests mocking vendor behavior",
+        "Add env.example entries for vendor config"
+      ],
+      "checks": [
+        "No hardcoded secrets",
+        "Retries & idempotency present"
+      ]
+    }
+  ]
+}

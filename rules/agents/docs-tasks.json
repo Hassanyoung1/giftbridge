@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "tasks": [
+    {
+      "id": "update-readme",
+      "description": "Write a clear README for a feature: purpose, API, env, run steps, tests."
+    },
+    {
+      "id": "changelog-entry",
+      "description": "Generate a changelog entry summarizing changes and migration notes."
+    }
+  ]
+}
