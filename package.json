@@ -1,0 +1,13 @@
+{
+  "name": "giftbridge",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
